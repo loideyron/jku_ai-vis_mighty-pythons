@@ -3,6 +3,8 @@
 **Tool:** Codex, GPT-6 Astra  
 **Scope:** brainstorming, implementation, interpretation, and refinement of the [multiple-actions notebook](../phase1/AI-aided/multiple_actions_investigation.ipynb).
 
+By Simon Stromberger K12111267
+
 ## 1. Choosing a focused investigation
 
 **Request:** I asked the assistant to inspect the course instructions and my AI-aided teammate's existing notebooks to identify useful further work and ideas.

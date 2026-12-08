@@ -1,4 +1,5 @@
 # AI Interaction Protocol (dataset-context-model-behaviour.ipynb)
+By Vladyslav Protsko K12147981
 
 ## Overview
 AI assistance was used throughout the Phase I project as a support for exploring analytical options, developing visualizations, improving notebook organization, and refining written explanations. The interaction was iterative: suggestions were requested for specific parts of the work, reviewed against the project requirements and available results, and then accepted, adapted, or left out.
