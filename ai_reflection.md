@@ -1,6 +1,8 @@
 # AI-Aided Pair: Reflection on Phase II
-by: K12148218: Ostap Ohlashennyy
-    K12434880: Lloyd Aaron Yandoc
+
+by: 
+ - K12148218: Ostap Ohlashennyy
+ - K12434880: Lloyd Aaron Yandoc
 
 ## Phase II Notebooks
 
@@ -12,11 +14,6 @@ AI-aided pair: `phase2/AI-aided/`
 - [phase2_ai-aided_lloyd.ipynb](phase2/AI-aided/phase2_ai-aided_lloyd.ipynb) (Lloyd): the consolidated analysis that answers the two questions.
 
 Human pair: `phase2/human/phase2_human.ipynb`.
-
-## Guiding Questions
-
-1. What do RoBERTa's token contributions and learned representations reveal about missed requirements annotated with multiple actions?
-2. How do these differ when additional ambiguity reasons are present and the model detects the requirement as ambiguous?
 
 ## Reflection
 
