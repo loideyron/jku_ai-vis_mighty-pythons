@@ -32,4 +32,29 @@ should be copied into `models/roberta-pure-seed-42/`. The model weights are then
 - Annotated PURE Dataset:
   - https://github.com/profzivkovic/software-requirements-ambiguity-detection-replication
 
+# Repository structure
 
+Both pairs analyzed the same fine-tuned RoBERTa model. Vladyslav Protsko and Simon Stromberger used AI in Phase I, and Ostap Ohlashennyy and Lloyd Aaron Yandoc used AI in Phase II.
+
+```text
+.
+├── phase1/
+│   ├── AI-aided/
+│   │   ├── dataset-context-model-behaviour.ipynb  (Vladyslav Protsko)
+│   │   └── multiple_actions_investigation.ipynb  (Simon Stromberger)
+│   └── Human/
+│       ├── phase1_human_lloyd.ipynb  (Lloyd Aaron Yandoc)
+│       └── phase1_human_ostap.ipynb  (Ostap Ohlashennyy)
+└── phase2/
+    ├── AI-aided/
+    │   ├── ostap_representations.ipynb  (Ostap Ohlashennyy)
+    │   ├── ostap_token_attribution.ipynb  (Ostap Ohlashennyy)
+    │   ├── phase2_ai-aided_lloyd.ipynb  (Lloyd Aaron Yandoc)
+    │   └── phase2_ai-aided_lloyd_experiments.ipynb  (Lloyd Aaron Yandoc)
+    └── human/
+        └── phase2_human.ipynb  (Vladyslav Protsko and Simon Stromberger)
+```
+
+- [Training code and setup](training/README.md), [datasets and split](data/), and [training and evaluation results](results/).
+- [AI interaction records for both phases](ai-interactions/), [Phase I reflection](ai_reflection_midpoint.md), and [Phase II reflection](ai_reflection.md).
+- [Phase I slides](phase1/phase1.pdf) and [midpoint recording link](phase1/Phase1_VideoReport.txt).
